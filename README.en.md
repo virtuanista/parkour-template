@@ -1,28 +1,54 @@
 <p align="center"><a href="README.md">Español</a> · <b>English</b></p>
 
+<a href="https://virtuanista.github.io/parkour-template/">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/hero-oscuro.webp">
+    <img src="docs/hero-claro.webp" width="100%" alt="Screenshot of Parkour Template running in the browser">
+  </picture>
+</a>
+
 <div align="center">
 
-# Parkour Template 🏃
+# Parkour Template
 
-**Your parkour game starts here.** An open third-person template for the browser, created by [virtuanista](https://github.com/virtuanista).
+**Your parkour game starts here: an open third-person template for the browser.**
 
-[![Play now](https://img.shields.io/badge/▶_Play_now-in_the_browser-d8553a?style=for-the-badge)](https://virtuanista.github.io/parkour-template/)
-[![Use template](https://img.shields.io/badge/Use_template-create_repository-147d7a?style=for-the-badge)](https://github.com/virtuanista/parkour-template/generate)
-
-![TypeScript](https://img.shields.io/badge/TypeScript-3178c6?logo=typescript&logoColor=white)
-![three.js](https://img.shields.io/badge/three.js-000000?logo=threedotjs&logoColor=white)
-![Vite](https://img.shields.io/badge/Vite-646cff?logo=vite&logoColor=white)
-![MIT License](https://img.shields.io/badge/license-MIT-blue)
-
-![Start screen](docs/capturas/menu.png)
+[![Play](https://img.shields.io/badge/Play-in_the_browser-2ea44f?style=flat-square)](https://virtuanista.github.io/parkour-template/)
+[![MIT License](https://img.shields.io/badge/license-MIT-blue?style=flat-square)](LICENSE)
+![three.js](https://img.shields.io/badge/three.js-000000?style=flat-square&logo=threedotjs&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178c6?style=flat-square&logo=typescript&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-646cff?style=flat-square&logo=vite&logoColor=white)
 
 </div>
 
-## What it is
+An original project ready for anyone to use in full: code, level, mannequin, animation, interface and tests. You can copy, modify and publish it, including for commercial purposes, as long as you keep the MIT license notice.
 
-An original project by virtuanista, ready for anyone to use in full: code, level, mannequin, animation, interface and tests. You can copy, modify and publish it, including for commercial purposes, as long as you keep the MIT license notice.
+## Play
 
-## Mechanics
+Go to **[virtuanista.github.io/parkour-template](https://virtuanista.github.io/parkour-template/)**. There is nothing to install. The interface is in Spanish.
+
+To start your own game, click **[Use this template](https://github.com/virtuanista/parkour-template/generate)** or clone the repository (see [Run locally](#run-locally)).
+
+<table>
+  <tr>
+    <td width="50%" align="center"><img src="docs/capturas/menu.png" width="100%" alt="Start screen"><br><sub>Start screen</sub></td>
+    <td width="50%" align="center"><img src="docs/capturas/wallrun.png" width="100%" alt="Wall run in the A/B comparison"><br><sub>Wall run in the A/B comparison</sub></td>
+  </tr>
+</table>
+
+## Controls
+
+| Action | Keyboard and mouse | Gamepad | Touch |
+| --- | --- | --- | --- |
+| Move | WASD or arrow keys | Left stick | Drag on the left half |
+| Camera | Mouse (click to capture the pointer) | Right stick | Drag on the right half |
+| Sprint | Shift | RT or click the left stick | Drag further |
+| Jump, vault, mantle | Space | A | *Saltar* button |
+| Crouch and slide | C or Ctrl | B | *Agachar* button |
+| Restart the run | R | | |
+| Back to the menu | Tab | | |
+
+## Features
 
 | Mechanic | How to trigger it | How it works |
 | --- | --- | --- |
@@ -37,35 +63,15 @@ An original project by virtuanista, ready for anyone to use in full: code, level
 | Roll | Land fast while moving | Keeps your speed; without it, a hard landing |
 | Respawn | Fall into the void | Returns to the last checkpoint |
 
-![Wall run in the A/B comparison](docs/capturas/wallrun.png)
+- **Two control variants**: A, manual, and B, fluid. 50/50 split, `?variant=A|B` to force one and `?mode=ab` to compare them.
+- **Camera** with collision, and keyboard, mouse, gamepad and touch controls.
 
-## What's included
+## How it works
 
 - **Deterministic simulation** at 60 Hz, separate from rendering.
 - **Environment detection** with traces: height, depth, clearance and landing ground.
 - **Procedural animation** with two-bone IK: the hands reach for the actual edge.
-- **Camera** with collision, and keyboard, mouse, gamepad and touch controls.
-- **Two control variants**: A, manual, and B, fluid. 50/50 split, `?variant=A|B` to force one and `?mode=ab` to compare them.
-- **Tests**: unit, A/B with 200 simulated runs per variant and E2E in Chrome, with CI and GitHub Pages.
-
-## Getting started
-
-Click *Use template* or clone the repository (Node 24):
-
-```sh
-git clone https://github.com/virtuanista/parkour-template.git
-cd parkour-template
-npm install
-npm run dev
-```
-
-| Command | What for |
-| --- | --- |
-| `npm run check` | Types, build and all the tests |
-| `npm run ab` | A/B results |
-| `npm run preview` | View the build at `localhost:4173` |
-
-## Make it yours
+- **Tests**: unit, A/B with 200 simulated runs per variant and E2E in Chrome, with CI and deployment to GitHub Pages.
 
 | To change | File |
 | --- | --- |
@@ -76,26 +82,34 @@ npm run dev
 | Lights, colors and camera | `src/view/stage.ts` |
 | Menu and interface | `index.html`, `src/style.css` |
 
-## Limitations
+**Limitations:** collisions with straight boxes, no ramps or meshes; no multiplayer. The A/B uses bots, so it is no substitute for real players. Gamepad and touch have not yet been tested on physical devices.
 
-Collisions with straight boxes, no ramps or meshes; no multiplayer. The A/B uses bots, so it is no substitute for real players. Gamepad and touch have not yet been tested on physical devices.
+## Run locally
 
-## License
+You need [Node.js](https://nodejs.org) 24 (the version used by CI and deployment).
 
-Original code, level and art under [MIT](LICENSE), with mechanics common to the genre. three.js (MIT) belongs to its authors. No code or assets from other games or engines.
+```sh
+git clone https://github.com/virtuanista/parkour-template.git
+cd parkour-template
+npm install
+npm run dev
+```
 
-<p align="center">
-	Repository made by <a href="https://github.com/virtuanista" target="_blank">virtu 🎣</a>
-</p>
+| Command | What for |
+| --- | --- |
+| `npm run check` | Types, build and all the tests (E2E uses Chrome) |
+| `npm test` | Unit and A/B tests |
+| `npm run ab` | Detailed A/B results |
+| `npm run preview` | View the build at `localhost:4173` |
 
-<p align="center">
-	<img src="https://open.soniditos.com/cat_footer.svg" alt="Cat" />
-</p>
+## Credits and license
 
-<p align="center">
-	Copyright &copy; 2026
-</p>
+Original code, level and art under the [MIT](LICENSE) license, with mechanics common to the genre. three.js (MIT) belongs to its authors. No code or assets from other games or engines.
 
-<p align="center">
-	<a href="LICENSE"><img src="https://img.shields.io/static/v1.svg?style=for-the-badge&label=License&message=MIT&logoColor=d9e0ee&colorA=363a4f&colorB=b7bdf8" alt="MIT License" /></a>
-</p>
+---
+
+<div align="center">
+
+Made by [Pepe Alvar](https://github.com/virtuanista)
+
+</div>
