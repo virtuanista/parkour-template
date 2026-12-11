@@ -1,10 +1,7 @@
 <p align="center"><b>Español</b> · <a href="README.en.md">English</a></p>
 
 <a href="https://virtuanista.github.io/parkour-template/">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="docs/hero-oscuro.webp">
-    <img src="docs/hero-claro.webp" width="100%" alt="Captura de Parkour Template jugándose en el navegador">
-  </picture>
+  <img src="docs/hero.webp" width="100%" alt="Captura de Parkour Template jugándose en el navegador">
 </a>
 
 <div align="center">
@@ -110,6 +107,6 @@ Código, nivel y arte originales bajo licencia [MIT](LICENSE), con mecánicas ha
 
 <div align="center">
 
-Hecho por [Pepe Alvar](https://github.com/virtuanista)
+Hecho por [Pepe Alvar](https://github.com/virtuanista) · [Portafolio](https://virtuanista.github.io/) · [Ficha del proyecto](https://virtuanista.github.io/p/parkour/)
 
 </div>
